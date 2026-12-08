@@ -33,6 +33,8 @@ Command line application that generates, saves and compare file hashes.
       py .\Assignment_3_File_Hashing.py "file_path" --print
       Example: py .\Assignment_3_File_Hashing.py "C:\Users\CHERRY JUNIA\Downloads\test project\index.html" --print  
 
+      NB: Printing the hash will not automatically save it use the --save argument to save the hash
+
 ### How to Compare a Hash
       py .\Assignment_3_File_Hashing.py "file_path" --compare
       Example: py .\Assignment_3_File_Hashing.py "C:\Users\CHERRY JUNIA\Downloads\test project\index.html" --compare
@@ -42,6 +44,8 @@ Command line application that generates, saves and compare file hashes.
 ### How to Change the algorithm
       py .\Assignment_3_File_Hashing.py "file_path" --algorithm md5
       Example: py .\Assignment_3_File_Hashing.py "C:\Users\CHERRY JUNIA\Downloads\test project\index.html" --algorithm md5 
+
+      NB: Changing the algorithm does not save the hash not does it update the saved hash, to save or update the json file use the argument --save
 
 ### How to change the algorithm and print
       py .\Assignment_3_File_Hashing.py "file_path" --algorithm md5 --print
