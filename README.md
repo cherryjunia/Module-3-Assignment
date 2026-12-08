@@ -22,7 +22,7 @@ Command line application that generates, saves and compare file hashes.
       You can test that python is installed and working by running the command pip on the terminal and you should get a list of outputs telling you how to use it.
 ### 2) Running the Downloaded Python script in terminal.
       Open terminal and navigate to where the python script was saved.
-      Use the command py .\Assignment_3_File_Hashing.py -h to get the help output showing positional and optional argument
+      Use the command "py .\Assignment_3_File_Hashing.py -h" to get the help output showing positional and optional argument
       The --algorithm shows a list of valid algorithms to use for the hashing process.
 <img width="1482" height="345" alt="image" src="https://github.com/user-attachments/assets/158761e9-bc22-49cd-9075-e8e78ec0ecb3" />
 
