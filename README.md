@@ -25,6 +25,32 @@ Command line application that generates, saves and compare file hashes.
       Use the command py .\Assignment_3_File_Hashing.py -h to get the help output showing positional and optional argument
 <img width="1482" height="345" alt="image" src="https://github.com/user-attachments/assets/158761e9-bc22-49cd-9075-e8e78ec0ecb3" />
 
+### How to save a hash
+      py .\Assignment_3_File_Hashing.py "file_path" --save
+      Example: py .\Assignment_3_File_Hashing.py "C:\Users\CHERRY JUNIA\Downloads\test project\index.html" --save   
+
+### How to print a hash
+      py .\Assignment_3_File_Hashing.py "file_path" --print
+      Example: py .\Assignment_3_File_Hashing.py "C:\Users\CHERRY JUNIA\Downloads\test project\index.html" --print  
+
+### How to Compare a Hash
+      py .\Assignment_3_File_Hashing.py "file_path" --compare
+      Example: py .\Assignment_3_File_Hashing.py "C:\Users\CHERRY JUNIA\Downloads\test project\index.html" --compare
+
+      NB. Only a previously saved Hash can be compared, if it does not exist in the json file you will get an error.
+
+### How to Change the algorithm
+      py .\Assignment_3_File_Hashing.py "file_path" --algorithm md5
+      Example: py .\Assignment_3_File_Hashing.py "C:\Users\CHERRY JUNIA\Downloads\test project\index.html" --algorithm md5 
+
+### How to change the algorithm and print
+      py .\Assignment_3_File_Hashing.py "file_path" --algorithm md5 --print
+      Example: py .\Assignment_3_File_Hashing.py "C:\Users\CHERRY JUNIA\Downloads\test project\index.html" --algorithm md5 --print
+
+### How to change the algorithm and Save
+      py .\Assignment_3_File_Hashing.py "file_path" --algorithm md5 --save
+      Example: py .\Assignment_3_File_Hashing.py "C:\Users\CHERRY JUNIA\Downloads\test project\index.html" --algorithm md5 --save
+
 
       
 
