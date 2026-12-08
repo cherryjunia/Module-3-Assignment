@@ -57,6 +57,12 @@ Command line application that generates, saves and compare file hashes.
       Example: py .\Assignment_3_File_Hashing.py "C:\Users\CHERRY JUNIA\Downloads\test project\index.html" --algorithm md5 --save
 
 
+### Reflection.
+
+      This Project helped me understand structural programming, breaking the issue down into smaller chunks and solving each individually.
+      Then finally putting everything together to get a complete working solution.
+      One of the challenges was figuring how to split the code structure which i borrowed some ideas from AI and also combining everything together and including error handling.
+      This project allowed me to implement what i have learned so far and helped improve my debugging skills.
       
 
 
