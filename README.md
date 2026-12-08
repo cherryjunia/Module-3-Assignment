@@ -8,6 +8,13 @@ Command line application that generates, saves and compare file hashes.
 
 ### hashlib:
       Generates Cryptographic hash Values.
+### argparse:
+      Supports Command Lind Argument.
+### json:
+      Stores and returns hash values in JSON format.
+### from pathlib import Path
+      Handles file paths and checks that a file exist
+
 
 
 
