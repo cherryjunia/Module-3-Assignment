@@ -102,8 +102,8 @@ parser = argparse.ArgumentParser(
 parser.add_argument("file", help="Path to the File")
 parser.add_argument("--algorithm", default="sha256", choices=sorted(hashlib.algorithms_available), help="Hashing Algorithm (Default: sha256)" )
 parser.add_argument("--print", action="store_true", help="Print Generated Hash")
-parser.add_argument("--save", action="store_true", help="Saved Generated Hash")
-parser.add_argument("--compare", action="store_true", help="Compare file and saved hash")
+parser.add_argument("--save", action="store_true", help="Saves Generated Hash")
+parser.add_argument("--compare", action="store_true", help="Compares file and saved hash")
 
 args = parser.parse_args()
 
